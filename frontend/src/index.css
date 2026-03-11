@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Islamic Travel Design System - Clean & Modern */
+
+@layer base {
+  :root {
+    /* Primary - Emerald Green (Islamic) */
+    --primary: 158, 64%, 35%;
+    --primary-foreground: 0, 0%, 100%;
+
+    /* Secondary - Warm Gold */
+    --secondary: 43, 74%, 49%;
+    --secondary-foreground: 0, 0%, 100%;
+
+    /* Background - Warm Cream */
+    --background: 40, 33%, 98%;
+    --foreground: 220, 20%, 15%;
+
+    /* Card - Pure White */
+    --card: 0, 0%, 100%;
+    --card-foreground: 220, 20%, 15%;
+
+    /* Muted - Soft Gray */
+    --muted: 40, 20%, 94%;
+    --muted-foreground: 220, 10%, 45%;
+
+    /* Accent - Teal */
+    --accent: 168, 50%, 40%;
+    --accent-foreground: 0, 0%, 100%;
+
+    /* Popover */
+    --popover: 0, 0%, 100%;
+    --popover-foreground: 220, 20%, 15%;
+
+    /* Destructive */
+    --destructive: 0, 72%, 51%;
+    --destructive-foreground: 0, 0%, 100%;
+
+    /* Border & Input */
+    --border: 40, 20%, 88%;
+    --input: 40, 20%, 88%;
+    --ring: 158, 64%, 35%;
+
+    --radius: 0.75rem;
+
+    /* Custom Islamic Theme Colors */
+    --emerald: 158, 64%, 35%;
+    --emerald-light: 158, 50%, 92%;
+    --emerald-dark: 158, 70%, 25%;
+    --gold: 43, 74%, 49%;
+    --gold-light: 43, 70%, 85%;
+    --cream: 40, 33%, 96%;
+    --cream-dark: 35, 20%, 90%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(158, 64%, 35%) 0%, hsl(168, 50%, 40%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(43, 74%, 49%) 0%, hsl(35, 80%, 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(158, 64%, 20%) 0%, hsl(158, 64%, 25%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsla(220, 20%, 15%, 0.05);
+    --shadow-md: 0 4px 6px -1px hsla(220, 20%, 15%, 0.08), 0 2px 4px -2px hsla(220, 20%, 15%, 0.05);
+    --shadow-lg: 0 10px 15px -3px hsla(220, 20%, 15%, 0.1), 0 4px 6px -4px hsla(220, 20%, 15%, 0.05);
+    --shadow-xl: 0 20px 25px -5px hsla(220, 20%, 15%, 0.1), 0 8px 10px -6px hsla(220, 20%, 15%, 0.05);
+    --shadow-gold: 0 4px 14px 0 hsla(43, 74%, 49%, 0.25);
+    --shadow-emerald: 0 4px 14px 0 hsla(158, 64%, 35%, 0.25);
+
+    /* Sidebar */
+    --sidebar-background: 0, 0%, 98%;
+    --sidebar-foreground: 220, 20%, 15%;
+    --sidebar-primary: 158, 64%, 35%;
+    --sidebar-primary-foreground: 0, 0%, 100%;
+    --sidebar-accent: 40, 20%, 94%;
+    --sidebar-accent-foreground: 220, 20%, 15%;
+    --sidebar-border: 40, 20%, 88%;
+    --sidebar-ring: 158, 64%, 35%;
+  }
+
+  .dark {
+    --primary: 158, 50%, 50%;
+    --primary-foreground: 0, 0%, 100%;
+    --secondary: 43, 74%, 55%;
+    --secondary-foreground: 0, 0%, 10%;
+    --background: 220, 20%, 10%;
+    --foreground: 40, 20%, 95%;
+    --card: 220, 20%, 13%;
+    --card-foreground: 40, 20%, 95%;
+    --muted: 220, 15%, 18%;
+    --muted-foreground: 220, 10%, 60%;
+    --accent: 168, 45%, 45%;
+    --accent-foreground: 0, 0%, 100%;
+    --popover: 220, 20%, 13%;
+    --popover-foreground: 40, 20%, 95%;
+    --destructive: 0, 62%, 50%;
+    --destructive-foreground: 0, 0%, 100%;
+    --border: 220, 15%, 20%;
+    --input: 220, 15%, 20%;
+    --ring: 158, 50%, 50%;
+    --sidebar-background: 220, 20%, 10%;
+    --sidebar-foreground: 40, 20%, 95%;
+    --sidebar-primary: 158, 50%, 50%;
+    --sidebar-primary-foreground: 0, 0%, 100%;
+    --sidebar-accent: 220, 15%, 18%;
+    --sidebar-accent-foreground: 40, 20%, 95%;
+    --sidebar-border: 220, 15%, 20%;
+    --sidebar-ring: 158, 50%, 50%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer components {
+  /* Container */
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 768px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  /* Islamic Geometric Pattern Background */
+  .islamic-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%23059669%22%20fill-opacity%3D%220.05%22%3E%3Cpath%20d%3D%22M30%200L60%2030L30%2060L0%2030z%20M30%2010L50%2030L30%2050L10%2030z%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* Hero Section Styles */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  /* Card Hover Effects */
+  .card-hover {
+    transition: all 0.3s ease-out;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* WhatsApp Button */
+  .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: all 0.3s;
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    color: white;
+    box-shadow: 0 4px 14px 0 rgba(37, 211, 102, 0.35);
+  }
+
+  .btn-whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 rgba(37, 211, 102, 0.45);
+  }
+
+  /* Primary Button with Gradient */
+  .btn-primary-gradient {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: all 0.3s;
+    background: var(--gradient-primary);
+    color: white;
+    box-shadow: var(--shadow-emerald);
+  }
+
+  .btn-primary-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 hsla(158, 64%, 35%, 0.35);
+  }
+
+  /* Gold Accent */
+  .gold-accent {
+    color: hsl(var(--secondary));
+  }
+
+  .gold-bg {
+    background: var(--gradient-gold);
+  }
+
+  /* Section Styles */
+  .section-padding {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  
+  @media (min-width: 768px) {
+    .section-padding {
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+    }
+  }
+
+  /* Badge Styles */
+  .badge-open {
+    background-color: hsl(var(--emerald-light));
+    color: hsl(var(--emerald));
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .badge-private {
+    background-color: hsl(var(--gold-light));
+    color: hsl(var(--gold));
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  /* Animate on scroll */
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Floating Animation */
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  /* Pulse glow for CTA */
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+    }
+    50% {
+      box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+  }
+}
